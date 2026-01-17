@@ -1,0 +1,17 @@
+User-agent: *
+Disallow: /wp-admin/
+Disallow: /2017/
+Disallow: /beaufitul-life/
+Disallow: /category/demo-03/
+Disallow: /category/design/
+Disallow: /community/
+Disallow: /contact-us/
+Disallow: /elements/
+Disallow: /order-tracking/
+Disallow: /student-corner/
+Disallow: /tag/
+Disallow: /detail/
+Disallow: /winter-in-london/
+Disallow: /wp.serviceworker
+Allow: /wp-admin/admin-ajax.php
+Sitemap:https://www.uniassignmentmaster.co.uk/sitemap.xml

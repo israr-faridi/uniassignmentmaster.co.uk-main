@@ -1,0 +1,9 @@
+#RewriteEngine on
+RewriteCond %{HTTP_HOST} ^uniassignmentmaster.co.uk$ [OR]
+RewriteCond %{HTTP_HOST} ^uniassignmentmaster.co.uk$
+RewriteRule ^/?$ "https\:\/\/uniassignmentmaster.co.uk\/" [R=301,L]
+#Remove .html
+RewriteCond %{THE_REQUEST} /([^.]+)\.html [NC]
+RewriteRule ^ /%1 [L,R]
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.*?)/?$ /$1.php [L]

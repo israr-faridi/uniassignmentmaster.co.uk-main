@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Assignment Writing Service UK - Uni Assignment Master</title>
+    <meta name="description" content="Uni Assignment Master: Get affordable assignment writing services from PhD-certified academic writers. 100% Human Written | No Ai & No Plagiarism Paper.">
+    <?php include'links.php'?>
+    <link rel="canonical" href="https://uniassignmentmaster.co.uk" />
+</head>
+
+<body>
+    <!-- HEADER SECTION START -->
+    <?php include'header.php'?>
+    <!-- HEADER SECTION END  -->
+
+    <!-- HERO SECTION START -->
+    <section class="hero container-fluid">
+        <div class="container">
+            <div class="row align-items-center ">
+                <div class="hero-content col-lg-7 col-md-12">
+                    
+                    <h1>Get Rid of the Academic Stress With the<span> Best Assignment Writing Services</span> UK</h1>
+                    <p>University life can feel like juggling glass balls with one hand tied behind your back. One slip,
+                        and the pressure hits fast. Uni Assignment Master steps in as your calm corner. Here, your
+                        deadlines stop feeling scary. Your workload feels lighter. And you finally get space to breathe
+                        while we take care of the writing tasks that keep stealing your hours.</p>
+                        
+                        <!-- Hero Btn-->
+                     <?php include 'hero-btn.php'?>
+                    
+                </div>
+                <div class="col-lg-5 col-md-12">
+                    <?php include'top-form.php'?>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- HERO SECTION END -->
+
+    <!-- TRUSTH REVIEWS SECTION START -->
+    <section class="trust-reviews">
+        <div class="container">
+            <div class="row justify-content-center align-items-center">
+                <img class="img-fluid trust-reviews-img " src="./assets/images/review1.webp" alt="">
+                <img class="img-fluid trust-reviews-img " src="./assets/images/review2.webp" alt="">
+                <img class="img-fluid trust-reviews-img " src="./assets/images/review3.webp" alt="">
+            </div>
+        </div>
+    </section>
+    <!-- TRUSTH REVIEWS SECTION START -->
+
+    <!-- PROFESSIONAL WRITER SECTION START -->
+    <section class="professional-writer">
+        <div class="container">
+            <div class="row align-items-center ">
+                <!-- SLider Start -->
+                <div class="professional-image col-lg-5 col-md-5 col-sm-12">
+                    <img class="img-fluid" src="./assets/images/professional-image.webp" alt="Professional Image">
+                </div>
+                <!-- SLider End -->
+
+                <div class="professional-writer-data col-lg-7 col-md-7 col-sm-12">
+                    <h2>Your Go-To Place for Assignment Writing Service UK</h2>
+                    <p>Uni Assignment Master supports students across the UK who feel stretched thin between lectures,
+                        work shifts, and personal life. Our assignment writers hold strong academic backgrounds and help
+                        you shape assignments that feel clear and well-structured. We keep things simple, so you always
+                        know you're in capable hands.</p>
+                    <div class="row professional-writer-review-box">
+                        <!-- <div class="row"> -->
+                        <div
+                            class="professional-writer-review col-lg-6 col-md-6 col-sm-6  col-12 d-flex align-items-center gap-3">
+                            <i class="ri-verified-badge-fill"></i>
+                            <div class="professional-writer-review-text">
+                                <p>Writers experience</p>
+                                <h3>4+ years</h3>
+                            </div>
+                        </div>
+                        <div
+                            class="professional-writer-review col-lg-6 col-md-6 col-sm-6  col-12 d-flex align-items-center gap-3">
+                            <i class="ri-star-smile-fill"></i>
+                            <div class="professional-writer-review-text">
+                                <p>Success rate</p>
+                                <h3>97%</h3>
+                            </div>
+                        </div>
+
+
+                        <!-- </div> -->
+                    </div>
+                </div>
+            </div>
+    </section>
+    <!-- PROFESSIONAL WRITER SECTION END -->
+
+    <!-- ASSIGNMENT HELP SECTION START -->
+    <section class="Assignmenthelp">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="Assignmenthelp-header col-lg-8 col-md-9 col-sm-12 col-12 text-center">
+                    <h2>What Makes Our Assignment Writing Services Stand Out</h2>
+                    <p>We focus on giving students writing help that feels smooth and stress-free. Everything we offer
+                        revolves around clarity and comfort.</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="Assignmenthelp-main-data justify-content-between align-items-center row">
+                    <div class="Assignmenthelp-main-list-box col-lg-8 col-md-12 col-sm-12">
+                        <div class="Assignmenthelp-list-box d-flex align-items-start gap-3">
+                            <i class="ri-calendar-schedule-line"></i>
+                            <div class="Assignmenthelp-list-text">
+                                <h4>Clear Communication</h4>
+                                <p>With Uni Assignment Master UK, you will always be updated on the progress of your
+                                    assignment.</p>
+
+                            </div>
+                        </div>
+                        <div class="Assignmenthelp-list-box d-flex align-items-start gap-3">
+                            <i class="ri-edit-2-line"></i>
+                            <div class="Assignmenthelp-list-text">
+                                <h4>Friendly Writers</h4>
+                                <p>We have a team of professionals who listen, understand your brief, and write with
+                                    care and precision.</p>
+
+                            </div>
+                        </div>
+                        <div class="Assignmenthelp-list-box d-flex align-items-start gap-3">
+                            <i class="ri-verified-badge-line"></i>
+                            <div class="Assignmenthelp-list-text">
+                                <h4>On-Time Delivery</h4>
+                                <p>Once you submit your details to us and we start working on your assignments, your
+                                    deadline becomes our milestone.</p>
+
+                            </div>
+                        </div>
+                        <div class="Assignmenthelp-list-box d-flex align-items-start gap-3">
+                            <i class="ri-contacts-book-3-line"></i>
+                            <div class="Assignmenthelp-list-text">
+                                <h4>Quality Work</h4>
+                                <p>We write each assignment with solid academic standards in mind. We provide you with
+                                    the assignments that are 100% original and of high quality. </p>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="whatsapp-chat  col-lg-4 col-md-12 col-sm-12">
+                        <img class="img-fluid" src="./assets/images/whatsapp-chat.webp" alt="">
+                    </div>
+                </div>
+    </section>
+    <!-- ASSIGNMENT HELP SECTION END -->
+
+    <!-- ASSIGNMENT ACE SECTION START -->
+
+    <section class="Assignmentace">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="Assignmentace-head col-lg-8 col-md-9 col-sm-12 col-12 text-center align-items-center ">
+                    <h2>Why Students Feel Confident Choosing Our Assignment Writing Services UK</h2>
+                    <p>We do more than complete assignments. We help students regain balance. Many find relief knowing
+                        someone is handling the workload with honesty and consistency.</p>
+                </div>
+            </div>
+
+            <div class="row Assignmentace-benefit-main justify-content-between align-items-center">
+                <div class="Assignmentace-benefit text-center col-lg-4 col-md-4 col-sm-4">
+                    <img class="img-fluid" src="./assets/images/assignment.webp" alt="">
+                    <h3>Less Pressure</h3>
+                    <p>You get space to focus on exams or even just rest, while we manage the writing part. Assignments
+                        stop stacking up once you have our steady support.</p>
+                </div>
+                <div class="Assignmentace-benefit text-center col-lg-4 col-md-4 col-sm-4">
+                    <img class="img-fluid" src="./assets/images/price.webp" alt="">
+                    <h3>Better Grades</h3>
+                    <p>Our UK assignment writers shape your ideas into clear academic content. You submit work that
+                        feels structured and meaningful.</p>
+                </div>
+                <div class="Assignmentace-benefit text-center col-lg-4 col-md-4 col-sm-4">
+                    <img class="img-fluid" src="./assets/images/qualified.webp" alt="">
+                    <h3>Reliable Support</h3>
+                    <p>You gain a dependable service that doesn’t vanish when the deadline gets close. We stay
+                        responsive at every step.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ASSIGNMENT ACE SECTION END -->
+
+    <!-- PROFESSIONAL EDITORS SECTION START -->
+    <section class="Professional-Editor">
+        <div class="container">
+            <div class="row justify-content-end">
+                <div class="col-lg-7">
+                    <div class="professional-editor-data">
+                        <span>Stop Stressing. Start Scoring.</span>
+                        <h2>Your Assignments Deserve Expert Hands</h2>
+                        <p>Let the late-night panic fade out. Leverage our <a href="https://www.uniassignmentmaster.co.uk/buy-assignment-online">buy assignment UK</a> services so you can finally
+                            get work that matches your expectations without the usual chaos or confusion.</p>
+                       <!-- Hero Btn-->
+                     <?php include 'hero-btn.php'?>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- PROFESSIONAL EDITORS SECTION END -->
+
+    <!-- HELP SERVICES SECTION START -->
+    <section class="Help-Service">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="Help-Service-Header col-lg-8 col-md-9 col-sm-12 col-12 text-center">
+                    <h2>Everything You Need To Ace Your Assignment</h2>
+                    <p>We offer a wide range of online assignment writing services that can cater to your different
+                        academic tasks. You can choose the service that fits your goals.</p>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row justify-content-center">
+                <!-- Discount Package Start -->
+                <div class="col-lg-4 col-md-9">
+                    <div class="discount-pakage">
+                        <div class="discount-pakage-top">
+                            <img class="img-fluid w-100" src="./assets/images/discount-img.webp" alt="">
+                            <div class="discount-pakage-btn">
+                                <a href="">Get Discount Now</a>
+                            </div>
+                        </div>
+                        <div class="discount-pakage-center">
+                            <div class="discount-pakage-center-header text-center">
+                                <i class="ri-gift-fill"></i>
+                                <h3>What’s included</h3>
+                            </div>
+                            <div class="discount-pakage-list">
+                                <table class="table">
+                                    <tbody>
+                                        <tr>
+                                            <td><span class="discount-pakage-text">Best Writer</span></td>
+                                            <td><span class="table-price">$19.99</span></td>
+                                            <td><span class="table-free">FREE</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td><span class="discount-pakage-text">Paper Formatting</span></td>
+                                            <td><span class="table-price">$17.49</span></td>
+                                            <td><span class="table-free">FREE</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td><span class="discount-pakage-text">Titile Page</span></td>
+                                            <td><span class="table-price">$14.99</span></td>
+                                            <td><span class="table-free">FREE</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td><span class="discount-pakage-text">Table of Contents</span></td>
+                                            <td><span class="table-price">$3.49</span></td>
+                                            <td><span class="table-free">FREE</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td><span class="discount-pakage-text">Unlimited revision</span></td>
+                                            <td><span class="table-price">$6.99</span></td>
+                                            <td><span class="table-free">FREE</span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="discount-pakage-center-bottom text-center">
+
+                                <h4>Get all of these for:</h4>
+                                <p><s>$62.95</s> <span>FREE</span></p>
+                                <div class="discount-pakage-bottom-btn">
+                                    <a href="#">Do My Thesis <i class="ri-checkbox-circle-fill"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Discount Package End -->
+
+                <!-- Help Service Box Start -->
+                <div class="col-lg-8 col-md-12">
+                    <div class="row">
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                            <div class="Help-service-box">
+                                <i class="ri-award-fill"></i>
+                                <h3>Buy Assignment Online</h3>
+                                <p>At Uni Assignment Master, you get quick, simple, secure, and ready-made academic
+                                    support that is customised to your topic.</p>
+                            </div>
+                            <div class="Help-service-box">
+                                <i class="ri-award-fill"></i>
+                                <h3>Physics Assignment Help</h3>
+                                <p>These services are great for students struggling with formulas or theory. We make the
+                                    content clearer and easier to submit.</p>
+                            </div>
+                            <div class="Help-service-box">
+                                <i class="ri-award-fill"></i>
+                                <h3>Business Assignment Help</h3>
+                                <p>Our business help is ideal for those handling case studies or market discussions that
+                                    feel too heavy to manage alone.</p>
+                            </div>
+                              <div class="Help-service-box">
+                                <i class="ri-award-fill"></i>
+                                <h3>Global Assignment Help</h3>
+                                <p>Students from different countries trust our services because we keep the process simple and clear. We offer reliable writing services that follow all instructions closely, no matter where you study. </p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                            <div class="Help-service-box">
+                                <i class="ri-award-fill"></i>
+                                <h3>Management Assignment Help</h3>
+                                <p>Management students can get support in projects focusing on leadership, planning, or
+                                    organisational concepts.</p>
+                            </div>
+                            <div class="Help-service-box">
+                                <i class="ri-award-fill"></i>
+                                <h3>Finance Assignment Help</h3>
+                                <p>We provide assistance that is helpful for students who face calculations and
+                                    financial models that feel confusing at first glance.</p>
+                            </div>
+                            <div class="Help-service-box">
+                                <i class="ri-award-fill"></i>
+                                <h3>MBA Assignment Help</h3>
+                                <p>Our MBA assignment help services are designed for postgraduate students balancing
+                                    intense study loads and complex writing tasks.</p>
+                            </div>
+                            <div class="Help-service-box">
+                                <i class="ri-award-fill"></i>
+                                <h3>Online Exam Help</h3>
+                                <p>Our experts can provide you with steady support when the online exam feels rushed and confusing. You will have the experts who understand the subject matter and approach each question calmly. </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Help Service Box End -->
+
+            </div>
+        </div>
+    </section>
+
+    <!-- HELP SERVICES SECTION END -->
+
+
+
+    <!-- OUR ESSAY WRITTER SECTION START -->
+    <section class="Our-Essay-Writer">
+        <!-- Our Essay Writter Header Start -->
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-7">
+                    <div class="Our-Essay-Writer-Header">
+                        <h2>Meet the People <span>Behind the Work</span></h2>
+                        <p>Our professional assignment writers bring experience from universities across the UK. They
+                            write with care and stay connected throughout your project. You’ll always find someone for
+                            “<a href="https://www.uniassignmentmaster.co.uk/pay-for-assignments">do my assignment</a>” who understands your subject and your struggles at our site.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-12">
+                    <div class="swiper mySwiper1">
+                        <div class="swiper-wrapper">
+                            <!-- Slider box 1 -->
+                            <div class="swiper-slide slider-box">
+                                <div class="row">
+                                    <div class="col-lg-6 col-md-6 col-sm-6">
+                                        <div class="slider-box-left-side">
+                                            <div class="slider-box-left-side-header">
+                                                <div class="row align-items-center">
+
+                                                    <div class="col-lg-4 col-md-4 col-sm-4 col-4">
+                                                        <img class="img-fluid w-100"
+                                                            src="./assets/images/female-person.png" alt="">
+                                                    </div>
+                                                    <div class="col-lg-8 col-md-8 col-sm-8 col-8">
+                                                        <h4>Emily J. </h4>
+                                                        <div class="slider-star">
+                                                            <i class="ri-star-fill"></i>
+                                                            <i class="ri-star-fill"></i>
+                                                            <i class="ri-star-fill"></i>
+                                                            <i class="ri-star-fill"></i>
+                                                            <i class="ri-star-half-fill"></i>
+                                                            <span>4.6</span>
+                                                        </div>
+                                                        <p>(78 reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="slider-box-left-side-bottom">
+                                                <div class="slider-left-side-performence-box d-flex gap-3">
+                                                    <i class="ri-file-text-line"></i>
+                                                    <div class="slider-left-side-performence-box-data">
+                                                        <p>Finished orders:</p>
+                                                        <h5>236</h5>
+                                                    </div>
+                                                </div>
+                                                <div class="slider-left-side-performence-box d-flex gap-3">
+                                                    <i class="ri-medal-line"></i>
+                                                    <div class="slider-left-side-performence-box-data">
+                                                        <p>Success rate:</p>
+                                                        <h5>97%</h5>
+                                                    </div>
+                                                </div>
+                                                <div class="slider-left-side-performence-box d-flex gap-3">
+                                                    <i class="ri-pen-nib-line"></i>
+                                                    <div class="slider-left-side-performence-box-data">
+                                                        <p>Subjects:</p>
+                                                        <ul>
+                                                            <li>International Relations</li>
+                                                            <li>Global Studies</li>
+                                                            <!--<li>Government Studies</li>-->
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 col-sm-6">
+                                        <div class="slider-box-right-side">
+                                            <h3>Recent review about this
+                                                writer</h3>
+                                            <div class="slider-box-right-side-center">
+                                                <div class="slider-box-right-side-center-hearder d-flex gap-3 ">
+                                                    <i class="ri-graduation-cap-fill"></i>
+                                                    <div class="slider-box-right-side-center-hearder-data">
+                                                        <h3>Customer ID #58218</h3>
+                                                        <p>9 March 2025</p>
+                                                    </div>
+                                                </div>
+
+                                                <p>Emily supports essays that require strong argument flow and balanced viewpoints. Her writing reflects clear positioning and careful use of academic sources.</p>
+                                            </div>
+                                            <div class="slider-box-btn">
+                                                <a href="#">Hire</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slider box 2 -->
+                            <div class="swiper-slide slider-box">
+                                <div class="row">
+                                    <div class="col-lg-6 col-md-6 col-sm-6">
+                                        <div class="slider-box-left-side">
+                                            <div class="slider-box-left-side-header">
+                                                <div class="row align-items-center">
+
+                                                    <div class="col-lg-4 col-md-4 col-sm-4 col-4">
+                                                        <img class="img-fluid w-100"
+                                                            src="./assets/images/male-person.png" alt="">
+                                                    </div>
+                                                    <div class="col-lg-8 col-md-8 col-sm-8 col-8">
+                                                        <h4>Thomas K.</h4>
+                                                        <div class="slider-star">
+                                                            <i class="ri-star-fill"></i>
+                                                            <i class="ri-star-fill"></i>
+                                                            <i class="ri-star-fill"></i>
+                                                            <i class="ri-star-fill"></i>
+                                                            <i class="ri-star-half-fill"></i>
+                                                            <span>4.6</span>
+                                                        </div>
+                                                        <p>(87 reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="slider-box-left-side-bottom">
+                                                <div class="slider-left-side-performence-box d-flex gap-3">
+                                                    <i class="ri-file-text-line"></i>
+                                                    <div class="slider-left-side-performence-box-data">
+                                                        <p>Finished orders:</p>
+                                                        <h5>336</h5>
+                                                    </div>
+                                                </div>
+                                                <div class="slider-left-side-performence-box d-flex gap-3">
+                                                    <i class="ri-medal-line"></i>
+                                                    <div class="slider-left-side-performence-box-data">
+                                                        <p>Success rate:</p>
+                                                        <h5>98%</h5>
+                                                    </div>
+                                                </div>
+                                                <div class="slider-left-side-performence-box d-flex gap-3">
+                                                    <i class="ri-pen-nib-line"></i>
+                                                    <div class="slider-left-side-performence-box-data">
+                                                        <p>Subjects</p>
+                                                        <ul>
+                                                            <li>Architecture</li>
+                                                            <li>Built Environment</li>
+                                                            <!--<li>Government Studies</li>-->
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 col-sm-6">
+                                        <div class="slider-box-right-side">
+                                            <h3>Recent review about this
+                                                writer</h3>
+                                            <div class="slider-box-right-side-center">
+                                                <div class="slider-box-right-side-center-hearder d-flex gap-3 ">
+                                                    <i class="ri-graduation-cap-fill"></i>
+                                                    <div class="slider-box-right-side-center-hearder-data">
+                                                        <h3>Customer ID #68218</h3>
+                                                        <p>16 May 2025</p>
+                                                    </div>
+                                                </div>
+
+                                                <p>Thomas handles design reports and theory-based coursework with structured explanations. His writing keeps technical concepts accessible.</p>
+                                            </div>
+                                            <div class="slider-box-btn">
+                                                <a href="#">Hire</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slider box 3 -->
+                            <div class="swiper-slide slider-box">
+                                <div class="row">
+                                    <div class="col-lg-6 col-md-6 col-sm-6">
+                                        <div class="slider-box-left-side">
+                                            <div class="slider-box-left-side-header">
+                                                <div class="row align-items-center">
+
+                                                    <div class="col-lg-4 col-md-4 col-sm-4 col-4">
+                                                        <img class="img-fluid w-100"
+                                                            src="./assets/images/male-person.png" alt="">
+                                                    </div>
+                                                    <div class="col-lg-8 col-md-8 col-sm-8 col-8">
+                                                        <h4>Joshua A</h4>
+                                                        <div class="slider-star">
+                                                            <i class="ri-star-fill"></i>
+                                                            <i class="ri-star-fill"></i>
+                                                            <i class="ri-star-fill"></i>
+                                                            <i class="ri-star-fill"></i>
+                                                            <i class="ri-star-half-fill"></i>
+                                                            <span>4.6</span>
+                                                        </div>
+                                                        <p>(78 reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="slider-box-left-side-bottom">
+                                                <div class="slider-left-side-performence-box d-flex gap-3">
+                                                    <i class="ri-file-text-line"></i>
+                                                    <div class="slider-left-side-performence-box-data">
+                                                        <p>Finished orders:</p>
+                                                        <h5>256</h5>
+                                                    </div>
+                                                </div>
+                                                <div class="slider-left-side-performence-box d-flex gap-3">
+                                                    <i class="ri-medal-line"></i>
+                                                    <div class="slider-left-side-performence-box-data">
+                                                        <p>Success rate:</p>
+                                                        <h5>98%</h5>
+                                                    </div>
+                                                </div>
+                                                <div class="slider-left-side-performence-box d-flex gap-3">
+                                                    <i class="ri-pen-nib-line"></i>
+                                                    <div class="slider-left-side-performence-box-data">
+                                                        <p>Subjects</p>
+                                                        <ul>
+                                                            <li>Philosophy</li>
+                                                            <li> Ethics</li>
+                                                          
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 col-sm-6">
+                                        <div class="slider-box-right-side">
+                                            <h3>Recent review about this
+                                                writer</h3>
+                                            <div class="slider-box-right-side-center">
+                                                <div class="slider-box-right-side-center-hearder d-flex gap-3 ">
+                                                    <i class="ri-graduation-cap-fill"></i>
+                                                    <div class="slider-box-right-side-center-hearder-data">
+                                                        <h3>Customer ID #45218</h3>
+                                                        <p>9 November 2025</p>
+                                                    </div>
+                                                </div>
+
+                                                <p>Joshua works on concept-heavy essays that require careful reasoning. His writing helps abstract ideas feel structured and readable.</p>
+                                            </div>
+                                            <div class="slider-box-btn">
+                                                <a href="#">Hire</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slider box 4 -->
+                            <!--<div class="swiper-slide slider-box">-->
+                            <!--    <div class="row">-->
+                            <!--        <div class="col-lg-6 col-md-6 col-sm-6">-->
+                            <!--            <div class="slider-box-left-side">-->
+                            <!--                <div class="slider-box-left-side-header">-->
+                            <!--                    <div class="row align-items-center">-->
+
+                            <!--                        <div class="col-lg-4 col-md-4 col-sm-4 col-4">-->
+                            <!--                            <img class="img-fluid w-100"-->
+                            <!--                                src="./assets/images/male-person.png" alt="">-->
+                            <!--                        </div>-->
+                            <!--                        <div class="col-lg-8 col-md-8 col-sm-8 col-8">-->
+                            <!--                            <h4>David R.</h4>-->
+                            <!--                            <div class="slider-star">-->
+                            <!--                                <i class="ri-star-fill"></i>-->
+                            <!--                                <i class="ri-star-fill"></i>-->
+                            <!--                                <i class="ri-star-fill"></i>-->
+                            <!--                                <i class="ri-star-fill"></i>-->
+                            <!--                                <i class="ri-star-half-fill"></i>-->
+                            <!--                                <span>4.6</span>-->
+                            <!--                            </div>-->
+                            <!--                            <p>(103 reviews)</p>-->
+                            <!--                        </div>-->
+                            <!--                    </div>-->
+                            <!--                </div>-->
+                            <!--                <div class="slider-box-left-side-bottom">-->
+                            <!--                    <div class="slider-left-side-performence-box d-flex gap-4">-->
+                            <!--                        <i class="ri-file-text-line"></i>-->
+                            <!--                        <div class="slider-left-side-performence-box-data">-->
+                            <!--                            <p>Finished orders:</p>-->
+                            <!--                            <h5>736</h5>-->
+                            <!--                        </div>-->
+                            <!--                    </div>-->
+                            <!--                    <div class="slider-left-side-performence-box d-flex gap-4">-->
+                            <!--                        <i class="ri-medal-line"></i>-->
+                            <!--                        <div class="slider-left-side-performence-box-data">-->
+                            <!--                            <p>Success rate:</p>-->
+                            <!--                            <h5>98%</h5>-->
+                            <!--                        </div>-->
+                            <!--                    </div>-->
+                            <!--                    <div class="slider-left-side-performence-box d-flex gap-4">-->
+                            <!--                        <i class="ri-pen-nib-line"></i>-->
+                            <!--                        <div class="slider-left-side-performence-box-data">-->
+                            <!--                            <p>Subjects</p>-->
+                            <!--                            <ul>-->
+                            <!--                                <li>International Law</li>-->
+                            <!--                                <li>Criminal Justice</li>-->
+                            <!--                                <li>Government Studies</li>-->
+                            <!--                            </ul>-->
+                            <!--                        </div>-->
+                            <!--                    </div>-->
+                            <!--                </div>-->
+                            <!--            </div>-->
+                            <!--        </div>-->
+                            <!--        <div class="col-lg-6 col-md-6 col-sm-6">-->
+                            <!--            <div class="slider-box-right-side">-->
+                            <!--                <h3>Recent review about this-->
+                            <!--                    writer</h3>-->
+                            <!--                <div class="slider-box-right-side-center">-->
+                            <!--                    <div class="slider-box-right-side-center-hearder d-flex gap-3 ">-->
+                            <!--                        <i class="ri-graduation-cap-fill"></i>-->
+                            <!--                        <div class="slider-box-right-side-center-hearder-data">-->
+                            <!--                            <h3>Customer ID #64218</h3>-->
+                            <!--                            <p>9 November 2021</p>-->
+                            <!--                        </div>-->
+                            <!--                    </div>-->
+
+                            <!--                    <p>David did a fine job delivering a-->
+                            <!--                        paper in four hours, though he had-->
+                            <!--                        two days to execute my exercise.-->
+                            <!--                        My order is undoubtedly explicit-->
+                            <!--                        and structured.</p>-->
+                            <!--                </div>-->
+                            <!--                <div class="slider-box-btn">-->
+                            <!--                    <a href="#">Hire</a>-->
+                            <!--                </div>-->
+                            <!--            </div>-->
+                            <!--        </div>-->
+                            <!--    </div>-->
+                            <!--</div>-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Our Essay Writter Header End -->
+
+        <!-- Our Essay Writter Slider Start -->
+
+        <!-- Our Essay Writter Slider End -->
+
+    </section>
+    <!-- OUR ESSAY WRITTER SECTION END -->
+
+    <!-- BEST ASSIGNMENT SECTION START -->
+    <section class="Best-Assignment">
+        <!-- Best Assignment Header Start -->
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8 col-md-8 col-sm-12">
+                    <div class="Best-Assignment-header">
+                        <h2>Assignment Writing Services That Are Trustworthy and Easy to Rely On</h2>
+                        <p>Students reach out to us when the pressure becomes too much to handle. We respond with
+                            patience and clarity instead of confusing steps or technical talk. Every piece of work goes
+                            through a thoughtful process, so you feel confident before submission. You can expect
+                            honesty, steady updates, and writing that fits UK standards.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Best Assignment Header End -->
+        <!-- Best Assignment Box Start -->
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="Best-Assignment-hr-top"></div>
+                <div class="row align-items-stretch">
+                    <div class="col-lg-6 col-md-6 col-sm-12">
+                        <div class="Best-help-assignment-box Best-help-assignment-box-1">
+                            <h3>Affordable Online Assignment Writing Services Across the UK</h3>
+                            <p>Studying can already stretch your finances, so we keep our pricing simple and fair. Many
+                                students say our service feels like a huge relief because it doesn’t drain their budget.
+                                You
+                                pay for dependable help without any confusing extras.
+                                We keep things transparent to avoid surprise costs. You know exactly what your
+                                assignment
+                                will cost from the start, which helps students plan their month without adding to their
+                                stress.
+                            </p>
+                            <h3>Expert Assistance for Challenging Academic Projects</h3>
+                            <p>Some assignments seem to be a struggle to contain water in your hands. Whatever you do,
+                                things fall into a slip. Our staff assists you in organizing your thoughts and
+                                coherently defining your content. You will be more assured in submitting work that makes
+                                sense and meets the academic standards.</p>
+                            <p>Some students put off the tasks that they have just been avoiding. We can divide the
+                                material into easy steps and take you through it so as to make it feel less weighty.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-12">
+                        <div class="Best-help-assignment-box">
+                            <h3>Assignment Writing Service for Theory-Focused Subjects</h3>
+                            <p>Theory subjects can feel dry and confusing. Many students get stuck in the very first
+                                section. Our online assignment writers UK help you add meaning and flow to these
+                                assignments, so they stop feeling like endless pages of text. We create content that
+                                reads naturally and stays aligned with your topic.</p>
+                            <p>Whether it’s a reflective piece or an analytical paper, we shape your ideas into
+                                arguments that feel smooth and understandable. The pressure drops once the structure
+                                becomes clearer.</p>
+
+                            <h3>Reliable Academic Help for College and University Students</h3>
+                            <p>College and university students are under severe workloads that change over the year.
+                                Some weeks feel manageable, and others turn messy. We provide steady support through
+                                those heavier periods. You get a partner who helps you keep up without falling behind.
+                            </p>
+                            <p>Assignments become easier to handle once you have someone who understands your subject
+                                area. Our best assignment writers UK keep things organised, so your final work feels
+                                structured and ready for submission.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="Best-Assignment-hr"></div>
+            </div>
+        </div>
+        <!-- Best Assignment Box End -->
+
+    </section>
+    <!-- BEST ASSIGNMENT SECTION END -->
+
+
+<!-- GOOGLE REVIEW SECTION START -->
+    <?php include'google-reviews.php'?>
+<!-- GOOGLE REVIEW SECTION END -->
+
+
+    <!-- THESIS SECTION START -->
+    <section class="Thesis">
+        <div class="container">
+            <!-- Thesis Header Start -->
+            <div class="row justify-content-center text-center">
+                <div class="Thesis-header col-lg-8 col-md-9 col-sm-12 col-12">
+                    <h2>Ready to Get Your Assignment Sorted?</h2>
+                    <p>Don’t let another deadline push you into panic mode. Send us your task, relax for a while, and
+                        let our writers prepare work you’ll feel proud submitting.</p>
+                </div>
+            </div>
+            <!-- Thesis Header End -->
+
+
+            <!-- Thesis Counter Start -->
+            <div class="Thesis-Counter">
+                <div class="container">
+                    <div class="row justify-content-center text-center">
+                        <div class="Thesis-Counter-Counting-data col-lg-3 col-md-6 col-sm-6 col-6">
+                            <h3>119,70+</h3>
+                            <p>Papers delivered</p>
+                        </div>
+                        <div class="Thesis-Counter-Counting-data col-lg-3 col-md-6 col-sm-6 col-6">
+                            <h3>75,30+</h3>
+                            <p>Happy customers</p>
+                        </div>
+                        <div class="Thesis-Counter-Counting-data col-lg-3 col-md-6 col-sm-6 col-6">
+                            <h3>491</h3>
+                            <p>Online dissertation writers</p>
+                        </div>
+                        <div class="Thesis-Counter-Counting-data col-lg-3 col-md-6 col-sm-6 col-6">
+                            <h3>4.7</h3>
+                            <p>Satisfaction rate</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Thesis Counter End -->
+
+            <!-- Thesis Button Start -->
+            <div class="hero-btns justify-content-center d-flex gap-3">
+                <!-- Hero Btn-->
+                     <?php include 'hero-btn.php'?>
+            </div>
+            <!-- </div> -->
+            <!-- </div> -->
+            <!-- </div> -->
+            <!-- Thesis Button End -->
+
+        </div>
+    </section>
+     <!-- THESIS SECTION END -->
+
+
+
+<!-- ACE SECTION START -->
+    <section class="Ace">
+        <div class="container">
+            <!-- Ace Header Start -->
+            <div class="row justify-content-center">
+                <div class="text-center ">
+                    <div class="row justify-content-center">
+
+                        <h2 class="Ace-Header-Heading col-lg-8 col-md-9 col-sm-12 col-12">Why So Many UK Students Look
+                            for Extra Help</h2>
+                    </div>
+                    <p class="Ace-Header-para">University pressure affects everybody in different ways. There are those
+                        students who engage in part-time jobs, and they cannot possibly cope with endless assignments.
+                        Some of them find it hard to deal with topics that simply never make sense. While some of them
+                        have health-related or personal problems that distract them. A large number of international
+                        students experience a language challenge, which slows down their progress. Others are just
+                        afraid of structure, others just fail to meet deadlines that are infinite. Besides this,
+                        students are overwhelmed when the workload accumulates at a higher rate than anticipated. Also,
+                        the instructions are disorienting. Whatever the case, students reach a point where they need
+                        some assistance. That gap is filled with our assignment writing service with honesty and
+                        constant support.</p>
+                </div>
+            </div>
+            <!-- Ace Header End -->
+            <!-- Thesis Center Start -->
+            <!-- <div class="row "> -->
+            <!-- Thesis Center left Start -->
+            <div class="col-12 col-sm-12 col-md-6 col-lg-5">
+                <!-- Thesis Center Header Start -->
+                <!-- <div class="Thesis-Center-left">
+                        <h3>Why Students Need Thesis Services and
+                            Specialized Help?</h3>
+
+                        <p>Managing all the intricacies of thesis writing can be daunting. Our writing thesis service
+                            eases this pressure, turning potentially anxiety-filled presentations into confident
+                            dialogues. While many students find solace in the library's silence, the reality is that
+                            during their final academic year, many juggle jobs, families, and other responsibilities.
+                            Instead of burning the midnight oil, why not entrust your dissertation to professionals who
+                            can provide dependable online thesis help.</p>
+                        <p class="Thesis-Center-header-last">The most popular reasons students seek Masters thesis
+                            writing services are:</p> -->
+                <!-- Thesis-Center-List Start -->
+                <!-- <div class="Thesis-Center-list">
+                            <ul>
+                                <li>Reduced tension <p>Seeking assistance with dissertation writing makes the entire
+                                        process less stressful and demanding. Knowledgeable mentors stand by your
+                                        side,offering advice all the way to the final defense.</p>
+                                </li>
+                                <li>Valuable time management <p>Many students opt for custom thesiswriting services over
+                                        endless hoursspent over books. With our help, they can prioritize important
+                                        aspects of their lives without compromising their academic achievements.</p>
+                                </li>
+                                <li>Valuable time management <p>Many students opt for custom thesis writing services
+                                        over endless hours spent over books. With our help, they can prioritize
+                                        important aspects of their lives without compromising their academic
+                                        achievements.</p>
+                                </li>
+                                <li>Reduced tension <p>Seeking assistance with dissertation writing makes the entire
+                                        process less stressful and demanding. Knowledgeable mentors stand by your
+                                        side,offering advice all the way to the final defense.</p>
+                                </li>
+                                <li>Valuable time management <p>Many students opt for custom thesiswriting services over
+                                        endless hoursspent over books. With our help, they can prioritize important
+                                        aspects of their lives without compromising their academic achievements.</p>
+                                </li>
+                                <li>Valuable time management <p>Many students opt for custom thesis writing services
+                                        over endless hours spent over books. With our help, they can prioritize
+                                        important aspects of their lives without compromising their academic
+                                        achievements.</p>
+                                </li>
+                                <li>Valuable time management <p>Many students opt for custom thesis writing services
+                                        over endless hours spent over books. With our help, they can prioritize
+                                        important aspects of their lives without compromising their academic
+                                        achievements.</p>
+                                </li>
+
+                            </ul>
+                        </div> -->
+                <!-- Thesis-Center-List End -->
+                <!-- <p>By handing over your dissertation to our writing thesis services online, you cantake a
+                            significant load off your shoulders. We are equipped with insights and immense devotion
+                            necessary to tackle your challenges.</p> -->
+            </div>
+            <!-- Thesis Center Header End -->
+
+            <!-- Thesis Center Get Order Start -->
+            <!-- <div class="row">
+                        <div class="col-lg-12 col-md-12 col-sm-12">
+                            <div class="Thesis-Order-Now">
+                                <img class="img-fluid w-100" src="./assets/images/GON.webp" alt="">
+                                <div class="Thesis-btn">
+                                    <a href="#">Get Order Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div> -->
+            <!-- Thesis Center Get Order End -->
+
+        </div>
+        <!-- Thesis Center left End -->
+
+        <!-- Thesis Center right Start -->
+        <!-- <div class="col-12 col-sm-12 col-md-6  col-lg-7"> -->
+        <!-- <div class="Thesis-Center-right"> -->
+        <!-- <h3>Writer: Thesis Writing Service
+                            with Guaranteed Quality</h3>
+
+                        <p>ProThesisWriter is a trustworthy helper functioning according to the principles
+                            central to our thesis writing service doctrine. By carefully analyzing your
+                            instructions, we ensure a firm understanding of your project needs from the
+                            very beginning. We then cherry-pick a thesis paper writer who possesses topic
+                            expertise ideal for your dissertation. Our wizards conduct exhaustive research,
+                            leveraging resources from only the latest academic journals and databases.
+                            Through an iterative process, they polish arguments and flow based on your
+                            unique terms.</p> -->
+        <!-- <p class="Thesis-Center-header-last">When shovel-ready, we double-check for any inadvertent
+                            plagiarism and
+                            grammar issues, and make corrections as required until you are fully satisfied.
+                            This multi-step strategy enables us to deliver remarkable Masters thesis help.</p>
+
+                        <h3>More Than Just Master Thesis Writing
+                            Service</h3>
+
+                        <p>Our company proffers more than standard MA thesis writing service. Our
+                            expertise also fully encompasses doctoral-level projects and is suited for PhD
+                            thesis help. Whether you are pursuing your Master’s or PhD, our veteran thesis
+                            writers have the sharpened research and writing aptitude to deliver
+                            dissertations. Their intimate knowledge of the demands at both levels allows
+                            them to provide tailored guidance based on your program’s unique
+                            requirements.</p>
+                        <p class="Thesis-Center-header-last">From adeptly handling complex statistical analysis to
+                            nailing down an
+                            innovative doctorate thesis fit for publication, our PhDs enable you to shine
+                            regardless of the academic stage you are at. Lean on our thesis writing
+                            services during your graduate career and let the same trusted consultants
+                            who supported your Master’s empower you to attain the coveted title of
+                            Doctor.</p>
+
+
+                        <h3>Custom Thesis Writing Done by
+                            Professional Masters & PhD Thesis Writers</h3>
+
+                        <p>Our custom thesis writing service can assist with individual chapters or entire
+                            projects. We can pick up where you left off, or handle an entire dissertation
+                            from A to Z. Here's an overview of key dissertation sections students often
+                            seek help with:</p> -->
+        <!-- Thesis-Center-List Start -->
+        <!-- <div class="Thesis-Center-list">
+                            <ul>
+                                <li>Reduced tension <p>Seeking assistance with dissertation writing makes the entire
+                                        process less stressful and demanding. Knowledgeable mentors stand by your
+                                        side,offering advice all the way to the final defense.</p>
+                                </li>
+                                <li>Valuable time management <p>Many students opt for custom thesiswriting services over
+                                        endless hoursspent over books. With our help, they can prioritize important
+                                        aspects of their lives without compromising their academic achievements.</p>
+                                </li>
+                                <li>Valuable time management <p>Many students opt for custom thesis writing services
+                                        over endless hours spent over books. With our help, they can prioritize
+                                        important aspects of their lives without compromising their academic
+                                        achievements.</p>
+                                </li>
+                                <li>Reduced tension <p>Seeking assistance with dissertation writing makes the entire
+                                        process less stressful and demanding. Knowledgeable mentors stand by your
+                                        side,offering advice all the way to the final defense.</p>
+                                </li>
+                                <li>Valuable time management <p>Many students opt for custom thesiswriting services over
+                                        endless hoursspent over books. With our help, they can prioritize important
+                                        aspects of their lives without compromising their academic achievements.</p>
+                                </li>
+                                <li>Valuable time management <p>Many students opt for custom thesis writing services
+                                        over endless hours spent over books. With our help, they can prioritize
+                                        important aspects of their lives without compromising their academic
+                                        achievements.</p>
+                                </li>
+                                <li>Valuable time management <p>Many students opt for custom thesis writing services
+                                        over endless hours spent over books. With our help, they can prioritize
+                                        important aspects of their lives without compromising their academic
+                                        achievements.</p>
+                                </li>
+
+                            </ul>
+                        </div> -->
+        <!-- Thesis-Center-List End -->
+        <!-- <p class="Thesis-Center-header-last">Whatever stage you're at, we have pros who can pick up the
+                            torch and create a
+                            custom written thesis or dissertation in line with your bids.</p> -->
+
+        <!-- </div>
+                </div> -->
+        <!-- Thesis Center right End -->
+
+        <!-- </div> -->
+        <!-- Thesis Center End -->
+        </div>
+    </section>
+<!-- ACE SECTION END -->
+
+
+    <!-- FAQ SECTION START -->
+    <section class="FAQ">
+        <div class="container">
+            <!-- FAQ Header Start -->
+            <div class="row text-center justify-content-center">
+                <div class="col-lg-8 col-md-9 col-sm-12 col-12">
+                    <div class="FAQ-header">
+                        <h2>Frequently Asked Questions</h2>
+                        <p>Have any queries in your mind about our best assignment writing services UK? Browse our FAQs
+                            to clear your mind through the most frequently asked questions by students.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ Header End -->
+
+            <!-- FAQ Data Start -->
+            <div class="row">
+                <div class="col-12 col-sm-12 col-md-6 col-lg-6 mt-2">
+                    <div class="accordion FAQ-Data-main gap-3" id="accordionExample">
+                        <div class="accordion-item FAQ-list">
+                            <h2 class="accordion-header FAQ-heading">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    How fast can you finish an assignment?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse  collapse show"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    We can complete work within the given timeframes. Just share your deadline, and
+                                    we’ll match it.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item FAQ-list">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    Are your writers familiar with UK university standards?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    Yes, our writers study and work within the UK academic system, so they know what
+                                    your tutors can expect.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item FAQ-list">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    Can I request changes after receiving my assignment?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    Yes, you can ask for adjustments if something feels off or unclear.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-6 mt-2">
+                    <div class="accordion FAQ-Data-main gap-3" id="accordionExample2">
+                        <div class="accordion-item FAQ-list">
+                            <h2 class="accordion-header FAQ-heading">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseSix" aria-expanded="true" aria-controls="collapseSix">
+                                    Is your service confidential?
+                                </button>
+                            </h2>
+                            <div id="collapseSix" class="accordion-collapse  collapse show"
+                                data-bs-parent="#accordionExample2">
+                                <div class="accordion-body">
+                                    Absolutely. Your information stays private, and your work remains fully secure.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item FAQ-list">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
+                                    Do you cover technical subjects like physics or finance?
+                                </button>
+                            </h2>
+                            <div id="collapseSeven" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample2">
+                                <div class="accordion-body">
+                                    Yes, we have writers with backgrounds in scientific and business-based fields.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item FAQ-list">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseEight">
+                                    AHow do I place an order?
+                                </button>
+                            </h2>
+                            <div id="collapseEight" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample2">
+                                <div class="accordion-body">
+                                    Just send us your topic, deadline, and requirements. We’ll guide you through the
+                                    next steps.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div> 
+            <!-- FAQ Data End -->
+        </div>
+    </section>
+    <!-- FAQ SECTION END -->
+
+
+    <!-- FOOTER START -->
+   <?php include'footer.php'?>
